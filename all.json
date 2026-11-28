@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:48:39.663Z",
+  "generatedAt": "2026-11-28T21:03:41.188Z",
   "relayUrl": "https://playout-metadata-relay.jeremybris.workers.dev",
   "games": {
     "ps3-blus31274": {
@@ -277,6 +277,9 @@
     },
     "steam-631510": {
       "difficulty": "hard"
+    },
+    "steam-641080": {
+      "difficulty": "impossible"
     },
     "steam-653530": {
       "difficulty": "hard"
